@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salon_Hub</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      window.embeddedChatbotConfig = {
+        chatbotId: "cssYl0OuwY12Ry3O6wWcz",
+        domain: "www.chatbase.co",
+      };
+    </script>
+
+    <!-- <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("./service-worker.js")
+            .then((registration) => {
+              console.log("Service Worker registered:", registration);
+            })
+            .catch((error) => {
+              console.log("Service Worker registration failed:", error);
+            });
+        });
+      }
+    </script> -->
+    <script
+      src="https://www.chatbase.co/embed.min.js"
+      chatbotId="cssYl0OuwY12Ry3O6wWcz"
+      domain="www.chatbase.co"
+      defer
+    ></script>
+
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("sw-cached-site.js", function () {
+          navigator.serviceWorker.register("service-worker.js", {
+            scope: "/",
+          });
+        });
+      }
+      window.process = { env: { NODE_ENV: "production" } };
+    </script>
+  </body>
+</html>

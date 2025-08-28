@@ -1,0 +1,19 @@
+{
+  "name": "SalonHub",
+  "short_name": "Salon_Hub",
+  "description": "Advance appointment booking applicaton",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#181818",
+  "background_color": "#e0cc3b",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": ".",
+  "orientation": "portrait"
+}
